@@ -26,9 +26,9 @@ only vendor for sending messages that's supported:
 
 - Mandrill: https://mandrillapp.com
 
-RabbitMQ () is used to manage the communication between the producer and
-consumers. RabbitMQ acts as a communication bus that uses the AMQP
-(http://amqp.org) protocall. AMQP is an open, general-purpose protocol for
+[RabbitMQ](http://www.rabbitmq.com)is used to manage the communication between the producer and
+consumers. RabbitMQ acts as a communication bus that uses the [AMQP](http://amqp.org)
+protocall. AMQP is an open, general-purpose protocol for
 messaging.
 
 
