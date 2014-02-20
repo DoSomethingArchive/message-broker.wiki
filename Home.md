@@ -1,6 +1,3 @@
-Message Broker Wiki
------
-
 Consists of:
 * **Message Broker Producers**
   * [Message Broker Producer](https://github.com/DoSomething/message_broker_producer) (Drupal Module)
