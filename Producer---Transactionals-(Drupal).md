@@ -1,15 +1,15 @@
 Supports the following transactional types:
 * New User Registration (not login)
-  ```
-  $payload = array(
-    'activity' => 'new-user',
-    'email' => 'test@dosomething.org',
-    'merge_vars' => array(
-      'FNAME' => 'First-Name',
-      'UID' => 1234
-    ),
-  );
-  message_broker_producer_request('produceTransactional', $payload);
+```
+$payload = array(
+  'activity' => 'new-user',
+  'email' => 'test@dosomething.org',
+  'merge_vars' => array(
+    'FNAME' => 'First-Name',
+    'UID' => 1234
+  ),
+);
+message_broker_producer_request('produceTransactional', $payload);
 ```
 * Password Reset requests
   ```
