@@ -1,3 +1,8 @@
+Consists of:
+* Message Broker
+  * Message Broker Producer (Drupal Module)
+  * config.inc
+
 message-broker v0.1.2
 ==============
 
