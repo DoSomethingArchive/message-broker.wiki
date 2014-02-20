@@ -9,7 +9,7 @@ Consists of:
       * Standalone scripts to consume entries in the transactional queue and send requests to Mandrill
     * **Consumer - Email Unsubscribes** (0.1.3)
 * **Message Broker PHP Object Library** (shared by producers and consumers)
-  * [messagebroker-phplib](https://github.com/DoSomething/messagebroker-phplib)
+  * https://github.com/DoSomething/messagebroker-phplib
 * [**config.inc**](https://github.com/DoSomething/message-broker/wiki/config.inc) - environment variables
 
 message-broker v0.1.2
