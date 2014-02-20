@@ -32,19 +32,27 @@ protocall. AMQP is an open, general-purpose protocol for
 messaging.
 
 
-Message Broker Producer
+Message Broker Producers
 =================
 
-A dripal 7.x module that provides producer access to the Message Broker system.
-* https://github.com/DoSomething/message_broker_producer
-* Wrapper function for Object Library calls
-* Simple administration page for authentication details
+* **Producer - Transactionals** (Drupal) (0.1.2)
+  A dripal 7.x module that provides producer access to the Message Broker system.
+  * https://github.com/DoSomething/message_broker_producer
+  * Wrapper function for Object Library calls
+  * Simple administration page for authentication details
 
-Requirements:
+**Requirements**:
 Message Broker PHP Library - https://github.com/DoSomething/messagebroker-phplib
 
-Sponsored by DoSomething.org
+* **Producer - Email Unsubscribes** (Drupal) (0.1.3)
+  via MailChimp webhooks pointing at endpoint / callback
+* **Producer - Email Unsubscribes** (0.1.4)
+  Replaces Drupal module with stand alone script (node.js??)
 
+Message Broker Consumers
+=================
+* **Consumer - Transactionals** (0.1.2)
+* **Consumer - Email Unsubscribe** (0.1.3)
 
 Development Plan
 =================
