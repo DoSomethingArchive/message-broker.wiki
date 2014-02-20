@@ -1,7 +1,13 @@
 Consists of:
-* Message Broker
+* Message Broker Producers
   * [Message Broker Producer](https://github.com/DoSomething/message_broker_producer) (Drupal Module)
-  * [config.inc](https://github.com/DoSomething/message-broker/wiki/config.inc) - environment variables
+  * Currently in use on both the old and new world DoSomething Drupal sites.
+* Message Broker Consumer (transactionals)
+  * https://github.com/DoSomething/message-broker
+  * Standalone PHP script to consume entries in the transactional queue and send requests to Mandrill
+* Message Broker PHP Object Library (shared by producers and consumers)
+  * [messagebroker-phplib](https://github.com/DoSomething/messagebroker-phplib)
+* [config.inc](https://github.com/DoSomething/message-broker/wiki/config.inc) - environment variables
 
 message-broker v0.1.2
 ==============
