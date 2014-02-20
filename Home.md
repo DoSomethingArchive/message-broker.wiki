@@ -1,6 +1,6 @@
 Consists of:
 * Message Broker
-  * Message Broker Producer (Drupal Module)
+  * [Message Broker Producer](https://github.com/DoSomething/message_broker_producer) (Drupal Module)
   * [config.inc](https://github.com/DoSomething/message-broker/wiki/config.inc) - environment variables
 
 message-broker v0.1.2
@@ -27,11 +27,12 @@ Message Broker Producer
 =================
 
 A dripal 7.x module that provides producer access to the Message Broker system.
+* https://github.com/DoSomething/message_broker_producer
 * Wrapper function for Object Library calls
 * Simple administration page for authentication details
 
 Requirements:
-Message Broker PHP Library - https://github.com/DoSomething/message-broker
+Message Broker PHP Library - https://github.com/DoSomething/messagebroker-phplib
 
 Sponsored by DoSomething.org
 
