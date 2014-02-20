@@ -2,9 +2,12 @@ Consists of:
 * **Message Broker Producers**
   * [Message Broker Producer](https://github.com/DoSomething/message_broker_producer) (Drupal Module)
   * Currently in use on both the old and new world DoSomething Drupal sites.
-* **Message Broker Consumer** (transactionals)
+* **Message Broker Consumers**
   * https://github.com/DoSomething/message-broker
-  * Standalone PHP script to consume entries in the transactional queue and send requests to Mandrill
+  * Standalone scripts to consume entries in the RabbitMQ queues
+    * **Consumer - Transactionals** (0.1.2)
+      * Standalone scripts to consume entries in the transactional queue and send requests to Mandrill
+    * **Consumer - Email Unsubscribes** (0.1.3)
 * **Message Broker PHP Object Library** (shared by producers and consumers)
   * [messagebroker-phplib](https://github.com/DoSomething/messagebroker-phplib)
 * [**config.inc**](https://github.com/DoSomething/message-broker/wiki/config.inc) - environment variables
