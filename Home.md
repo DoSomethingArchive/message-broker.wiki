@@ -1,7 +1,7 @@
 Consists of:
 * Message Broker
   * Message Broker Producer (Drupal Module)
-  * [config.inc](https://github.com/DoSomething/message-broker/wiki/config.inc)
+  * [config.inc](https://github.com/DoSomething/message-broker/wiki/config.inc) - environment variables
 
 message-broker v0.1.2
 ==============
