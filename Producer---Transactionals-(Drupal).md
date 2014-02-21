@@ -1,5 +1,5 @@
 Supports the following transactional types:
-* New User Registration (not login)
+1. New User Registration (not login)
 ```
 $payload = array(
   'activity' => 'new-user',
@@ -12,7 +12,7 @@ $payload = array(
 message_broker_producer_request('produceTransactional', $payload);
 ```
 
-* Password Reset requests
+2. Password Reset requests
 ```
 $payload = array(
   'activity' => 'password-reset',
@@ -27,7 +27,7 @@ message_broker_producer_request('produceTransactional', $payload);
 ```
 Mandrill Template: https://mandrillapp.com/templates/preview?id=password-reset-email
 
-* Campaign Signups (it's ok if this results in a new user registration as well producing two transactional email messages 
+3. Campaign Signups (it's ok if this results in a new user registration as well producing two transactional email messages 
 ```
 $payload = array(
   'activity' => 'campaign-signup',
@@ -46,7 +46,7 @@ $payload = array(
 message_broker_producer_request('produceTransactional', $payload);
 ```
 
-* Campaign Report backs
+4. Campaign Report backs
 ```
 $payload = array(
   'activity' => 'campaign-reportback',
