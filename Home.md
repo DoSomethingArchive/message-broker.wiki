@@ -44,7 +44,7 @@ Message Broker Producers
 **Requirements**:
 Message Broker PHP Library - https://github.com/DoSomething/messagebroker-phplib
 
-* **Producer - Email Unsubscribes** (Drupal) (0.1.3)
+* **[Producer - Email Unsubscribe](https://github.com/DoSomething/message-broker/wiki/Producer-Email-Unsubscribe-(Drupal)---v0.1.3)** (Drupal) (0.1.3)
   via MailChimp webhooks pointing at endpoint / callback
 * **Producer - Email Unsubscribes** (0.1.4)
   Replaces Drupal module with stand alone script (node.js??)
