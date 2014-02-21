@@ -10,7 +10,7 @@ The DoSomething Message Broker system consists of:
     * **Consumer - Email Unsubscribes** (0.2.0)
 * **Message Broker PHP Object Library** (shared by producers and consumers)
   * https://github.com/DoSomething/messagebroker-phplib
-* [**config.inc**](https://sites.google.com/a/dosomething.org/tech/server/sensitive-config-variables/message-broker?pli=1) - environment variables
+* [**config.inc**](https://sites.google.com/a/dosomething.org/tech/server/sensitive-config-variables/message-broker?pli=1) - environment variables (DoSomething password protected)
 
 message-broker v0.1.2
 ==============
