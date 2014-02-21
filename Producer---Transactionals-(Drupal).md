@@ -25,7 +25,7 @@ $payload = array(
 );
 message_broker_producer_request('produceTransactional', $payload);
 ```
-  * Mandrill Template: https://mandrillapp.com/templates/preview?id=password-reset-email
+- Mandrill Template: https://mandrillapp.com/templates/preview?id=password-reset-email
 
 * Campaign Signups (it's ok if this results in a new user registration as well producing two transactional email messages 
 ```
