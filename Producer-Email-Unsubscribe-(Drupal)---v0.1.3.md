@@ -1,6 +1,6 @@
 ```
 $payload = array(
-  'activity' => 'unsubscriber-user',
+  'activity' => 'unsubscribe-user',
   'email' => 'test@dosomething.org',
   'merge_vars' => array(
     'FNAME' => 'First-Name',
@@ -9,3 +9,5 @@ $payload = array(
 );
 message_broker_producer_request('produceEmailUnsubscribe', $payload);
 ```
+
+* Create exchange to direct entries in EmailUnsubscribe queue as well as a transactional email to confirm unsubscription.
