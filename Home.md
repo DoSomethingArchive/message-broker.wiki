@@ -46,13 +46,20 @@ Message Broker PHP Library - https://github.com/DoSomething/messagebroker-phplib
 
 * **[Producer - Email Unsubscribe](https://github.com/DoSomething/message-broker/wiki/Producer-Email-Unsubscribe-(Drupal)---v0.2.0)** (Drupal) (0.2.0)
   via MailChimp webhooks pointing at endpoint / callback
-* **Producer - Email Unsubscribes** (0.3.0)
+* **Producer - Email Unsubscribes** (0.2.0+)
   Replaces Drupal module with stand alone script (node.js??)
+* **Producer - Digest** (0.2.0+)
+
+**Other Producers** (future)
+* 90 Day Registration
+* Yearly Anniversary
+* Birthday
 
 Message Broker Consumers
 =================
 * **Consumer - Transactionals** (0.1.2)
-* **Consumer - Email Unsubscribe** (0.2.0)
+* **Consumer - Email Unsubscribe** (0.2.0+)
+* **Consumer - Digest** (0.2.0+)
 
 Development Plan
 =================
