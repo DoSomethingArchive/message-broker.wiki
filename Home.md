@@ -7,7 +7,7 @@ The DoSomething Message Broker system consists of:
   * Standalone scripts to consume entries in the RabbitMQ queues
     * **Consumer - Transactionals** (0.1.2)
       * Standalone scripts to consume entries in the transactional queue and send requests to Mandrill
-    * **Consumer - Email Unsubscribes** (0.1.3)
+    * **Consumer - Email Unsubscribes** (0.2.0)
 * **Message Broker PHP Object Library** (shared by producers and consumers)
   * https://github.com/DoSomething/messagebroker-phplib
 * [**config.inc**](https://github.com/DoSomething/message-broker/wiki/config.inc) - environment variables
@@ -44,15 +44,15 @@ Message Broker Producers
 **Requirements**:
 Message Broker PHP Library - https://github.com/DoSomething/messagebroker-phplib
 
-* **[Producer - Email Unsubscribe](https://github.com/DoSomething/message-broker/wiki/Producer-Email-Unsubscribe-(Drupal)---v0.1.3)** (Drupal) (0.1.3)
+* **[Producer - Email Unsubscribe](https://github.com/DoSomething/message-broker/wiki/Producer-Email-Unsubscribe-(Drupal)---v0.1.3)** (Drupal) (0.2.0)
   via MailChimp webhooks pointing at endpoint / callback
-* **Producer - Email Unsubscribes** (0.1.4)
+* **Producer - Email Unsubscribes** (0.3.0)
   Replaces Drupal module with stand alone script (node.js??)
 
 Message Broker Consumers
 =================
 * **Consumer - Transactionals** (0.1.2)
-* **Consumer - Email Unsubscribe** (0.1.3)
+* **Consumer - Email Unsubscribe** (0.2.0)
 
 Development Plan
 =================
