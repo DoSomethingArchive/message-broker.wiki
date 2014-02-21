@@ -1,5 +1,6 @@
 Supports the following transactional types:
-1. New User Registration (not login)
+New User Registration (not login)
+----
 ```
 $payload = array(
   'activity' => 'new-user',
@@ -12,7 +13,8 @@ $payload = array(
 message_broker_producer_request('produceTransactional', $payload);
 ```
 
-2. Password Reset requests
+Password Reset requests
+----
 ```
 $payload = array(
   'activity' => 'password-reset',
