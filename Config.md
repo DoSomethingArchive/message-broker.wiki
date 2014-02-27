@@ -1,1 +1,1 @@
-See https://sites.google.com/a/dosomething.org/tech/server/sensitive-config-variables/message-broker for details. Required DoSomething access.
+See https://sites.google.com/a/dosomething.org/tech/server/sensitive-config-variables/message-broker for details. Requires DoSomething access.
