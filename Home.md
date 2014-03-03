@@ -7,7 +7,7 @@ The DoSomething Message Broker system consists of:
   * Standalone scripts to consume entries in the RabbitMQ queues
     * **Consumer - Transactionals** (0.1.2)
       * Standalone scripts to consume entries in the transactional queue and send requests to Mandrill
-    * **Consumer - Email Unsubscribes** (0.2.0)
+    * **Consumer - Email Unsubscribes** (0.3.0)
 * **Message Broker PHP Object Library** (shared by producers and consumers)
   * https://github.com/DoSomething/messagebroker-phplib
 * [**config.inc**](https://sites.google.com/a/dosomething.org/tech/server/sensitive-config-variables/message-broker?pli=1) - environment variables (DoSomething password protected)
