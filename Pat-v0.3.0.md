@@ -8,3 +8,7 @@ https://raw.github.com/DoSomething/message-broker/master/resources/0.3.0-Pat-140
 
 http://en.wikipedia.org/wiki/Postman_Pat
 
+---
+- [Payload](https://github.com/DoSomething/message-broker/wiki/Producer-Email-Unsubscribe-v0.3.0)d
+
+
