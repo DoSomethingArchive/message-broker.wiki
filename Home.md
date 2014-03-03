@@ -12,9 +12,6 @@ The DoSomething Message Broker system consists of:
   * https://github.com/DoSomething/messagebroker-phplib
 * [**config.inc**](https://sites.google.com/a/dosomething.org/tech/server/sensitive-config-variables/message-broker?pli=1) - environment variables (DoSomething password protected)
 
-- [Development Road Map](https://github.com/DoSomething/message-broker/wiki/Development-Roadmap)
-
-
 message-broker v0.1.2
 ==============
 
@@ -33,6 +30,8 @@ only vendor for sending messages that's supported:
 consumers. RabbitMQ acts as a communication bus that uses the [AMQP](http://amqp.org)
 protocall. AMQP is an open, general-purpose protocol for
 messaging.
+
+- [Development Road Map](https://github.com/DoSomething/message-broker/wiki/Development-Roadmap)
 
 
 Message Broker Producers
