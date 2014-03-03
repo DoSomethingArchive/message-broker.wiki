@@ -12,6 +12,9 @@ The DoSomething Message Broker system consists of:
   * https://github.com/DoSomething/messagebroker-phplib
 * [**config.inc**](https://sites.google.com/a/dosomething.org/tech/server/sensitive-config-variables/message-broker?pli=1) - environment variables (DoSomething password protected)
 
+- [Development Road Map](https://github.com/DoSomething/message-broker/wiki/Development-Roadmap)
+
+
 message-broker v0.1.2
 ==============
 
