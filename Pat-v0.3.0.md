@@ -1,0 +1,1 @@
+https://raw.github.com/DoSomething/message-broker/master/resources/0.3.0-Pat-140302.jpg
