@@ -1,5 +1,3 @@
-Development Plan
-=================
 **Current**
 - [Cliff - v-0.1.0](https://github.com/DoSomething/message-broker/wiki/Cliff---v0.1.0)
 
