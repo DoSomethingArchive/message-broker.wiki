@@ -1,6 +1,7 @@
 Development Plan
 =================
-The current development plan (2014-02-06 - Cliff v 0.1.0) diagram with related notes:
-https://raw.github.com/DoSomething/message-broker/master/resources/MessageBrokerDevPlan-Cliffv1_0_0-140206.jpg
+**Current**
+- [Cliff - v-0.1.0](https://github.com/DoSomething/message-broker/wiki/Cliff---v-0.1.0)
 
-![0.1.0](https://raw.github.com/DoSomething/message-broker/master/resources/MessageBrokerDevPlan-Cliffv1_0_0-140206.jpg)
+- [Shakespeare - v-0.2.0](https://github.com/DoSomething/message-broker/wiki/Shakespeare---v0.2.0)
+- [Pat - v-0.3.0](?)
