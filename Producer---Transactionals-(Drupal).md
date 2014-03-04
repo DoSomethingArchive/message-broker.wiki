@@ -3,7 +3,7 @@ Supports the following transactional types:
 **New User Registration (not login)**
 ```
 $payload = array(
-  'activity' => 'new-user',
+  'activity' => 'user-register',
   'email' => 'test@dosomething.org',
   'merge_vars' => array(
     'FNAME' => 'First-Name',
