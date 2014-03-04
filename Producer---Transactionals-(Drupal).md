@@ -16,7 +16,7 @@ message_broker_producer_request('produceTransactional', $payload);
 **Password Reset requests**
 ```
 $payload = array(
-  'activity' => 'password-reset',
+  'activity' => 'user-password',
   'email' => 'test@dosomething.org',
   'merge_vars' => array(
     'FNAME' => 'First-Name',
