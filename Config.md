@@ -11,3 +11,11 @@ See https://sites.google.com/a/dosomething.org/tech/server/sensitive-config-vari
 - Username: dosomething
 - Port: 5672
 - vHost: dosomething
+
+**Applications**
+
+ID
+1 - Drupal (Old World)
+2 - Drupal (New World)
+3 - mbp-mailchimp-webhooks
+4 - mbp-campaign-digest
