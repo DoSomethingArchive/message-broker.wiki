@@ -1,4 +1,4 @@
 - Jenkins: "http://10.241.0.14:8080":http://10.241.0.14:8080
 
-- Directory locations on rabbit1:
-  - producer / consumer apps: /opt/rabbit
+* Directory locations on rabbit1:
+  * producer / consumer apps: /opt/rabbit
