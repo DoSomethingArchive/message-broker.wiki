@@ -14,7 +14,7 @@ See https://sites.google.com/a/dosomething.org/tech/server/sensitive-config-vari
 
 **Applications**
 
-IDs
+"application_id"
 - Drupal (Old World): 1
 - Drupal (New World): 2
 - mbp-mailchimp-webhooks: 3
