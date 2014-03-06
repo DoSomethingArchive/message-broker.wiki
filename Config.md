@@ -1,9 +1,8 @@
-**Rabbit Server**
-
+### Rabbit Server
 - vhost: dosomething
 - user: dosomething
 
 Admin Dashboard: http://10.241.0.14:15672 via a VPN connection.
 
-**Application config/constants**
+### Application config/constants
 See https://sites.google.com/a/dosomething.org/tech/server/sensitive-config-variables/message-broker for details. Requires DoSomething access.
