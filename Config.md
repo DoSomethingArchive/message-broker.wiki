@@ -1,5 +1,5 @@
 ### mb-config.inc
-A single config file (mb-config.inc) is maintained in its own private repo. 
+A single config file (mb-config.inc) is maintained in its own private repo (git@github.com:DoSomething/messagebroker-config.git). 
 
 - The file will be deployed to /opt/rabbit. 
 - All producers and consumer apps will have a symlink to this file in their root directories. Typically this will be /opt/rabbit/producer and /opt/rabbit/consumer
