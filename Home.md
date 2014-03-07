@@ -1,6 +1,7 @@
-## Index
+### Index
 - [Config](https://github.com/DoSomething/message-broker/wiki/Config)
 
+### Outline
 The DoSomething Message Broker system consists of:
 * **Message Broker Producers**
   * [Message Broker Producer](https://github.com/DoSomething/message_broker_producer) (Drupal Module) https://github.com/DoSomething/message_broker_producer
