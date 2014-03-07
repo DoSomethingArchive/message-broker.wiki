@@ -1,3 +1,10 @@
+### mb-config.inc
+A single config file (mb-config.inc) is maintained in its own private repo. 
+
+- The file will be deployed to /opt/rabbit. 
+- All producers and consumer apps will have a symlink to this file in their root directories. Typically this will be /opt/rabbit/producer and /opt/rabbit/consumer
+- Producers and consumers will be responsible for including the file to get the necessary vars from it.
+
 ### Rabbit Server
 - vhost: dosomething
 - user: dosomething
