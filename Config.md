@@ -5,7 +5,7 @@ A single config file (mb-config.inc) is maintained in its own private repo (http
 - The mb-secure-config.inc file should also be in this location but **not* in the repo. The .gitignore file will keep this file out of the repo.
 - All producers and consumer apps will have a symlink to this file in their root directories. Example symlink setup from the command line:
 ```
-ln -s /opt/rabbit/messagebroker-config/mb-config.inc /opt/rabbit/mbc-registration-email/mb-config.inc
+$ ln -s /opt/rabbit/messagebroker-config/mb-config.inc /opt/rabbit/mbc-registration-email/mb-config.inc
 ```
 - Producers and consumers will be responsible for including the file to get the necessary vars from it.
 ```
