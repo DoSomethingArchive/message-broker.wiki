@@ -17,7 +17,11 @@ $ ln -s /opt/rabbit/messagebroker-config/mb-config.inc /opt/rabbit/mbc-registrat
 - vhost: dosomething
 - user: dosomething
 
-Admin Dashboard: http://10.241.0.14:15672 via a VPN connection.
+**Admin Dashboard**: http://10.241.0.14:15672 via a VPN connection.
+
+# Daemonizing: Ubuntu
+
+A simple [Upstart-style script](https://gist.github.com/mshmsh5000/aaabf09c6304bf642b8f) should be sufficient on modern Ubuntu distros.
 
 ### Application config/constants
 See https://sites.google.com/a/dosomething.org/tech/server/sensitive-config-variables/message-broker for details. Requires DoSomething access.
