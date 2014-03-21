@@ -16,7 +16,7 @@ The system is loosely coupled between producers:
 and consumers that issue email requests to vendors. Currently supporting:
 
 - Mandrill: https://mandrillapp.com
-- MailChimp: http://http://mailchimp.com/
+- MailChimp: http://http://mailchimp.com
 
 [RabbitMQ](http://www.rabbitmq.com)is used to manage the communication between the producer and
 consumers. RabbitMQ acts as a communication bus that uses the [AMQP](http://amqp.org)
