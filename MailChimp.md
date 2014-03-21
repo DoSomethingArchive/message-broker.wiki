@@ -1,3 +1,4 @@
 **merge_vars**
 
-* ** \*|FNAME|\* **
+* \*|FNAME|\*
+* \*|CAMPAIGN_NAME|\*
