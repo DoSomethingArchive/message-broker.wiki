@@ -13,7 +13,7 @@ The DoSomething Message Broker system consists of:
   * **MailChimp Unsubscribe Web Hooks Producer**  (0.3.0)
 * **Message Broker Consumers**
   * Standalone scripts to consume entries in the RabbitMQ queues
-    * ###Consumer - Transactionals (0.1.x)
+    * **Consumer - Transactionals** (0.1.x)
       * Standalone script to consume entries in the "transactionalQueue" queue that sends requests to Mandrill to generate email messages. Runs as daemon process watch queue for entries.
     * **Consumer - Registrations** (0.2.x)
       * Standalone script to consume entries in the userRegistrationQueue and mailchimpCampaignSignupQueue queues. Both process entries for batch submission to MailChimp to create email entries and assign interest group (campaign) settings. Runs a daily Jenkins cron job.
