@@ -7,12 +7,12 @@
 
 ### Outline
 The DoSomething Message Broker system consists of:
-####Message Broker Producers
-* [Message Broker Producer](https://github.com/DoSomething/message_broker_producer) (Drupal Module)
-  * Currently in use on both the old and new world DoSomething Drupal sites.
-* **MailChimp Unsubscribe Web Hooks Producer**  (0.3.0)
-####Message Broker Consumers
-* Standalone scripts to consume entries in the RabbitMQ queues
+* **Message Broker Producers**
+  * [Message Broker Producer](https://github.com/DoSomething/message_broker_producer) (Drupal Module)
+    * Currently in use on both the old and new world DoSomething Drupal sites.
+  * **MailChimp Unsubscribe Web Hooks Producer**  (0.3.0)
+* **Message Broker Consumers**
+  * Standalone scripts to consume entries in the RabbitMQ queues
     * **Consumer - Transactionals** (0.1.x)
       * Standalone script to consume entries in the "transactionalQueue" queue that sends requests to Mandrill to generate email messages. Runs as daemon process watch queue for entries.
     * **Consumer - Registrations** (0.2.x)
