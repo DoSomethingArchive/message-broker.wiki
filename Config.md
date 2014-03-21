@@ -31,6 +31,12 @@ See https://sites.google.com/a/dosomething.org/tech/server/sensitive-config-vari
 - Port: 5672
 - vHost: dosomething
 
+Development
+- Host: 10.241.0.14
+- Username: sandbox
+- Port: 5672
+- vHost: sandbox
+
 **Applications**
 
 "application_id"
