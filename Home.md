@@ -4,6 +4,7 @@
 - [Development-Roadmap](https://github.com/DoSomething/message-broker/wiki/Development-Roadmap)
 - [Producers](https://github.com/DoSomething/message-broker/wiki/Producers)
 - [Consumers](https://github.com/DoSomething/message-broker/wiki/Consumers)
+  - [MailChimp Details (service)](https://github.com/DoSomething/message-broker/wiki/MailChimp)
 
 Message Broker
 ==============
