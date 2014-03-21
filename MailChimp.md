@@ -1,3 +1,3 @@
 **merge_vars**
 
-* **\*|FNAME|\* **
+* ** \*|FNAME|\* **
