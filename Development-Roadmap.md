@@ -3,7 +3,7 @@
 
 **Planned**
 - [Pat - v-0.3.0](https://github.com/DoSomething/message-broker/wiki/Pat-v0.3.0)
-- Abe
+- Abe - v-0.1.4
 
 **Past**
 - [Cliff - v-0.1.0](https://github.com/DoSomething/message-broker/wiki/Cliff---v0.1.0)
