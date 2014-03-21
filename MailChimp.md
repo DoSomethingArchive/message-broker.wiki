@@ -2,18 +2,18 @@
 
 Merge vars are available in Mandrill transactional message:
 
-###user registration
+####user registration
 * \*|FNAME|\*
 * \*|CAMPAIGN_NAME|\*
 
-###password reset
+####password reset
 * \*|FNAME|\*
 * \*|CAMPAIGN_NAME|\*
 
-###campaign signup
+####campaign signup
 * \*|FNAME|\*
 * \*|CAMPAIGN_NAME|\*
 
-###campaign reportback
+####campaign reportback
 * \*|FNAME|\*
 * \*|CAMPAIGN_NAME|\*
