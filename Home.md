@@ -5,19 +5,18 @@
 - [Producers](https://github.com/DoSomething/message-broker/wiki/Producers)
 - [Consumers](https://github.com/DoSomething/message-broker/wiki/Consumers)
 
-message-broker v0.1.2
+Message Broker
 ==============
-
 A system to manage communication / messages sent to DoSomething.org members.
 The system is loosely coupled between producers:
 
 - Drupal 7 websites, New and Old world: http://dosomething.org
 - Other web applications
 
-and consumers that issue email requests to vendors. Currently Mandrill is the
-only vendor for sending messages that's supported:
+and consumers that issue email requests to vendors. Currently supporting:
 
 - Mandrill: https://mandrillapp.com
+- MailChimp: http://http://mailchimp.com/
 
 [RabbitMQ](http://www.rabbitmq.com)is used to manage the communication between the producer and
 consumers. RabbitMQ acts as a communication bus that uses the [AMQP](http://amqp.org)
