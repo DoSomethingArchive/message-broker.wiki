@@ -5,6 +5,7 @@
 - [Producers](https://github.com/DoSomething/message-broker/wiki/Producers)
 - [Consumers](https://github.com/DoSomething/message-broker/wiki/Consumers)
   - [MailChimp Details (service)](https://github.com/DoSomething/message-broker/wiki/MailChimp)
+  - [Mandrill Details (service)](https://github.com/DoSomething/message-broker/wiki/Mandrill-(service))
 
 Message Broker
 ==============
