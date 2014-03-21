@@ -2,6 +2,7 @@
 - [Config](https://github.com/DoSomething/message-broker/wiki/Config)
 - [SysOps](https://github.com/DoSomething/message-broker/wiki/SysOps)
 - [Development-Roadmap](https://github.com/DoSomething/message-broker/wiki/Development-Roadmap)
+- [Producers](https://github.com/DoSomething/message-broker/wiki/Producers)
 
 ### Outline
 The DoSomething Message Broker system consists of:
