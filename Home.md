@@ -40,10 +40,3 @@ protocall. AMQP is an open, general-purpose protocol for
 messaging.
 
 - [Development Road Map](https://github.com/DoSomething/message-broker/wiki/Development-Roadmap)
-
-
-Message Broker Consumers
-=================
-* **Consumer - Transactionals** (0.1.2)
-* **Consumer - Email Unsubscribe** (0.2.0+)
-* **Consumer - Digest** (0.2.0+)
