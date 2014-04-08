@@ -14,4 +14,4 @@ Message Broker PHP Library - https://github.com/DoSomething/messagebroker-phplib
 * **[Producer - User Event - Birthday](https://github.com/DoSomething/mbp-user-event)** (0.4.x)
 * **[Producer - User Digest Email](https://github.com/DoSomething/mbp-campaign-digest)** (0.5.x)
 * **Producer - User Digest Email** (0.5.x) mbp-digest-email
-* **Consumer - Persistent Cache** (0.6.x): mbc-cache
+* **Producer - Persistent Cache** (0.6.x): mbc-cache
