@@ -3,6 +3,7 @@
 
 **Planned**
 - [Newman - v-0.5.0](https://github.com/DoSomething/message-broker/wiki/Newman-v0.5.0)
+- Bukowski - v-0.6.0
 
 **Past**
 - [Pat - v-0.3.0](https://github.com/DoSomething/message-broker/wiki/Pat-v0.3.0)
