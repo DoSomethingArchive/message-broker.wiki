@@ -6,13 +6,10 @@
 **Requirements**:
 Message Broker PHP Library - https://github.com/DoSomething/messagebroker-phplib
 
-* **[Producer - Email Unsubscribe](https://github.com/DoSomething/message-broker/wiki/Producer-Email-Unsubscribe-(Drupal)---v0.2.x)** (Drupal) (0.2.x)
-  via MailChimp webhooks pointing at endpoint / callback
-* **Producer - Email Unsubscribes** (0.2.0+)
-  Replaces Drupal module with stand alone script (node.js??)
-* **Producer - Digest** (0.2.0+)
+* **[Producer - Email Unsubscribe](https://github.com/DoSomething/mbp-mailchimp-webhooks)** (Drupal) (0.3.x)
+  via MailChimp web hooks pointing at endpoint / callback
 
-**Other Producers** (future)
-* 90 Day Registration
-* Yearly Anniversary
-* Birthday
+**Planned**
+* **[Producer - User Event - Yearly Anniversary](https://github.com/DoSomething/mbp-user-event)** (0.4.x)
+* **[Producer - User Event - Birthday](https://github.com/DoSomething/mbp-user-event) (0.4.x)
+* **[Producer - User Digest Email](https://github.com/DoSomething/mbp-campaign-digest)** (0.5.x)
