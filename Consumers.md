@@ -1,5 +1,5 @@
 * **Consumer - Transactionals** (0.1.x): [mbc-transactional-email](https://github.com/DoSomething/mbc-transactional-email)
-  User activity triggered messages (campaign sign up / report back, general user registration, password reset request)
+User activity triggered messages (campaign sign up / report back, general user registration, password reset request)
 * **Consumer - User Campaign Activity to Mailchimp** (0.2.x)
   User campaign signups trigger updates to Mailchimp to keep email address updated with interest group (staff pic) settings. The interest group settings are used in Mailchimp to segment lists for general campaign mail outs.
 * **Consumer - Email Unsubscribe** (0.3.x)
