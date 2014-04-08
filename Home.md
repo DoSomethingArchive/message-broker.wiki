@@ -6,7 +6,7 @@
 - [Consumers](https://github.com/DoSomething/message-broker/wiki/Consumers)
   - [MailChimp Details](https://github.com/DoSomething/message-broker/wiki/MailChimp) (service)
   - [Mandrill Details](https://github.com/DoSomething/message-broker/wiki/Mandrill-(service)) (service)
-- Troubleshooting
+- [Troubleshooting](https://github.com/DoSomething/message-broker/wiki/Troubleshooting)
 
 Message Broker
 ==============
