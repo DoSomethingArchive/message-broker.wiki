@@ -29,4 +29,4 @@ protocall. AMQP is an open, general-purpose protocol for
 messaging.
 
 - [Development Road Map](https://github.com/DoSomething/message-broker/wiki/Development-Roadmap)
-![0.3.0](https://raw.github.com/DoSomething/message-broker/master/resources/0.3.0-Pat-140302.jpg)
+![0.5.0](https://raw.githubusercontent.com/DoSomething/message-broker/master/resources/0.5.0-Newman-140404.jpg (click for larger image))
