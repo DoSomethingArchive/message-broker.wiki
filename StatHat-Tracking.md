@@ -35,12 +35,12 @@ $statHat->addStatName('stat name 3');
 
 // To increment the counter to the stat name.
 $statHat->reportCount($count);
-
+```
+* `$statHat->reportCount($count);` The `$count` here doesn't necessarily need to be 1. If you give it a count of 5, it'll add to the total count on StatHat by 5.
+```
 // To report a value to the stat name.
 $statHat->reportValue($value);
 ```
-
-* `$statHat->reportCount($count);` The `$count` here doesn't necessarily need to be 1. If you give it a count of 5, it'll add to the total count on StatHat by 5.
 * To your second point, what you would do in that case is create different instances of the StatHat object. So it could be something like:
 ```
 $sh1A = new StatHat($ez_key, 'stat-base-1');
