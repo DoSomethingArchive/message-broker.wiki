@@ -1,7 +1,7 @@
 A stat tracking library has been created for use in message broker producers and consumers.
 https://github.com/DoSomething/mb-stat-tracker
 
-It can be added to a project through Composer by adding it in the composer.json:
+Add to a project through Composer in the composer.json:
 ```
 {
   "require": {
@@ -36,7 +36,7 @@ $statHat->addStatName('stat name 3');
 // To increment the counter to the stat name.
 $statHat->reportCount($count);
 ```
-* `$statHat->reportCount($count);` The `$count` here doesn't necessarily need to be 1. If you give it a count of 5, it'll add to the total count on StatHat by 5.
+* The `$count` doesn't necessarily need to be 1. If you give it a count of 5, it'll add to the total count on StatHat by 5.
 ```
 // To report a value to the stat name.
 $statHat->reportValue($value);
