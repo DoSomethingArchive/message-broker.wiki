@@ -40,4 +40,13 @@ $statHat->reportCount($count);
 $statHat->reportValue($value);
 ```
 
-https://github.com/DoSomething/message-broker/issues/46#issuecomment-41451576
+* `$statHat->reportCount($count);` The `$count` here doesn't necessarily need to be 1. If you give it a count of 5, it'll add to the total count on StatHat by 5.
+* To your second point, what you would do in that case is create different instances of the StatHat object. So it could be something like:
+```
+$sh1A = new StatHat($ez_key, 'stat-base-1');
+$sh1A->addStatName('name A');
+$sh1B = new StatHat($ez_key, 'stat-base-1');
+$sh1B->addStatName('name B');
+$sh2 = new StatHat($ez_key, 'stat-base-2');
+$sh2->addStatName('name name name');
+```
