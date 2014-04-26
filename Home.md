@@ -27,7 +27,7 @@ consumers. RabbitMQ acts as a communication bus that uses the [AMQP](http://amqp
 protocall. AMQP is an open, general-purpose protocol for
 messaging.
 
-- [Development Road Map - v0.3.x](https://github.com/DoSomething/message-broker/wiki/Development-Roadmap)
+- [Development Road Map](https://github.com/DoSomething/message-broker/wiki/Development-Roadmap)
 ![0.3.0](https://raw.github.com/DoSomething/message-broker/master/resources/0.3.0-Pat-140302.jpg)
 
 ### Outline
