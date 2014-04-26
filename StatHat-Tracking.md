@@ -39,3 +39,5 @@ $statHat->reportCount($count);
 // To report a value to the stat name.
 $statHat->reportValue($value);
 ```
+
+https://github.com/DoSomething/message-broker/issues/46#issuecomment-41451576
