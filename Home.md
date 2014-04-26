@@ -8,6 +8,8 @@
   - [MailChimp Details](https://github.com/DoSomething/message-broker/wiki/MailChimp) (service)
   - [Mandrill Details](https://github.com/DoSomething/message-broker/wiki/Mandrill-(service)) (service)
 - [User API](https://github.com/DoSomething/mb-users-api)
+- Monitoring
+  - [StatHat Tracking](https://github.com/DoSomething/message-broker/wiki/StatHat-Tracking)
 - [Troubleshooting](https://github.com/DoSomething/message-broker/wiki/Troubleshooting)
 
 Message Broker
