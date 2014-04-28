@@ -1,6 +1,7 @@
 A stat tracking library has been created for use in message broker producers and consumers.
 https://github.com/DoSomething/mb-stat-tracker
 
+## Add via Composer
 Add to a project through Composer in the composer.json:
 ```
 {
@@ -13,7 +14,7 @@ Add to a project through Composer in the composer.json:
 
 StatHat allows you to report and track values that are averaged over an aggregate, or increment a counter over time.
 
-Usage:
+## Usage
 ```
 use DoSomething\MBStatTracker\StatHat;
 
@@ -41,7 +42,7 @@ $statHat->reportCount($count);
 // To report a value to the stat name.
 $statHat->reportValue($value);
 ```
-* reportCount() in different places in the code to different StatNames. Create different instances of the StatHat object.
+* To report different stats to different stat names, create different instances of the StatHat object.
 ```
 $sh1A = new StatHat($ez_key, 'stat-base-1');
 $sh1A->addStatName('name A');
@@ -50,3 +51,6 @@ $sh1B->addStatName('name B');
 $sh2 = new StatHat($ez_key, 'stat-base-2');
 $sh2->addStatName('name name name');
 ```
+
+## Checking Reports
+After logging into the StatHat account, reported stats can be viewed here: https://www.stathat.com/v/stats
