@@ -14,7 +14,7 @@
     - [mbp-heartbeat](https://github.com/DoSomething/mbp-heartbeat)
     - [mbc-heartbeat](https://github.com/DoSomething/mbc-heartbeat)
 - [Troubleshooting](https://github.com/DoSomething/message-broker/wiki/Troubleshooting)
-- [Development How-To](https://github.com/DoSomething/message-broker/wiki/Development-How-To)
+- [Developer Getting Started](https://github.com/DoSomething/message-broker/wiki/Development-How-To)
 
 Message Broker
 ==============
