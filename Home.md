@@ -10,7 +10,7 @@
 - [User API](https://github.com/DoSomething/mb-users-api)
 - Monitoring
   - [StatHat Monitoring](https://github.com/DoSomething/message-broker/wiki/StatHat-Tracking): Near real time collection of counters at key points in the Message Broker applications (Producers and Consumers)
-  - [Heart Beat Monitoring](): Cron based submissions of real time test transactions resulting in end to end tests on regular intervals.
+  - [Heart Beat Monitoring](https://github.com/DoSomething/message-broker/wiki/Heartbeat): Cron based submissions of real time test transactions resulting in end to end tests on regular intervals.
     - [mbp-heartbeat](https://github.com/DoSomething/mbp-heartbeat)
     - [mbp-heartbeat](https://github.com/DoSomething/mbc-heartbeat)
 - [Troubleshooting](https://github.com/DoSomething/message-broker/wiki/Troubleshooting)
