@@ -24,6 +24,7 @@ $ ln -s /opt/rabbit/messagebroker-config/mb-config.inc /opt/rabbit/mbc-registrat
 A simple [Upstart-style script](https://gist.github.com/mshmsh5000/aaabf09c6304bf642b8f) should be sufficient on modern Ubuntu distros. The files lives on `rabbit1` at: `/etc/init/mbc-transactional-email.conf`
 
 ## Application config/constants
+### mb-secure-config.inc
 See https://sites.google.com/a/dosomething.org/tech/server/sensitive-config-variables/message-broker for details. Requires DoSomething access.
 
 - Host: 10.241.0.14
