@@ -9,8 +9,12 @@
   - [Mandrill Details](https://github.com/DoSomething/message-broker/wiki/Mandrill-(service)) (service)
 - [User API](https://github.com/DoSomething/mb-users-api)
 - Monitoring
-  - [StatHat Tracking](https://github.com/DoSomething/message-broker/wiki/StatHat-Tracking)
+  - [StatHat Monitoring](https://github.com/DoSomething/message-broker/wiki/StatHat-Tracking): Near real time collection of counters at key points in the Message Broker applications (Producers and Consumers)
+  - [Heart Beat Monitoring](): Cron based submissions of real time test transactions resulting in end to end tests on regular intervals.
+    - [mbp-heartbeat](https://github.com/DoSomething/mbp-heartbeat)
+    - [mbp-heartbeat](https://github.com/DoSomething/mbc-heartbeat)
 - [Troubleshooting](https://github.com/DoSomething/message-broker/wiki/Troubleshooting)
+- [Development How-To](https://github.com/DoSomething/message-broker/wiki/Development-How-To)
 
 Message Broker
 ==============
@@ -27,8 +31,7 @@ and consumers that issue email requests to vendors. Currently supporting:
 
 [RabbitMQ](http://www.rabbitmq.com)is used to manage the communication between the producer and
 consumers. RabbitMQ acts as a communication bus that uses the [AMQP](http://amqp.org)
-protocall. AMQP is an open, general-purpose protocol for
-messaging.
+protocall. AMQP is an open, general-purpose protocol for messaging.
 
 - [Development Road Map](https://github.com/DoSomething/message-broker/wiki/Development-Roadmap)
 https://raw.githubusercontent.com/DoSomething/message-broker/master/resources/0.5.0-Newman-140404.jpg (click for larger image)
