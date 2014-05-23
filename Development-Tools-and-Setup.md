@@ -16,7 +16,7 @@ Setup
 ```
 - A symlink in the root of the application to mb-config.inc in the [messagebroker-config](https://github.com/DoSomething/messagebroker-config) repository.
 - A symlink in the root of the application to wherever the mb-secure-config.inc file is. The contents of the file contain sensitive access details. Look in the DoSomething Tech wiki for details. 
-- Further configurations can be found at [Config wiki page](https://github.com/DoSomething/message-broker/wiki/Config).
+- Further configurations can be found at the [Config wiki page](https://github.com/DoSomething/message-broker/wiki/Config).
 
 Applications
 ----
