@@ -20,5 +20,5 @@ Setup
 
 Applications
 ----
-[RabbitMQ](http://www.rabbitmq.com/download.html)
+[RabbitMQ](http://www.rabbitmq.com/download.html) - A local copy of RabbitMQ can be used to be able to have full access to certain exchange/queues. There's also a development vhost "sandbox" that can be used for development that requires connecting to the remote server.
 
