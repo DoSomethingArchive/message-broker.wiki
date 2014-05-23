@@ -1,7 +1,7 @@
 Developer Getting Started
 ----------
 - [Concepts](https://github.com/DoSomething/message-broker/wiki/Development-How-To)
-- Development Tools
+- [Development Tools](https://github.com/DoSomething/message-broker/wiki/Development-Tools-and-Setup)
 
 Concepts
 ====
