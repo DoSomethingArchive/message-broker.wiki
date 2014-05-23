@@ -1,8 +1,11 @@
 All producers and consumers can be written in an language provided they can connect to RabbitMQ. In the case of DoSomething, PHP is used.
 
+Tools
+----
+- Install Composer: https://getcomposer.org/doc/00-intro.md#installation-nix which will be use to manage dependencies.
+
 Setup
 ----
-- Install Composer: https://getcomposer.org/doc/00-intro.md#installation-nix which will be use to manage dependances.
 - `composer.json` file containing configuration settings (including required libraries) for the application. Required libraries typically include:
 ```
 "require": {
