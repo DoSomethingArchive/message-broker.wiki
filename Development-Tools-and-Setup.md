@@ -1,6 +1,6 @@
 All producers and consumers can be written in an language provided they can connect to RabbitMQ. In the case of DoSomething, PHP is used.
 
-Prerequisites
+Setup
 ----
 - Install Composer: https://getcomposer.org/doc/00-intro.md#installation-nix which will be use to manage dependances.
 - `composer.json` file containing configuration settings (including required libraries) for the application. Required libraries typically include:
@@ -11,17 +11,6 @@ Prerequisites
   "DoSomething/messagebroker-phplib": "0.1.*",
   ...
 ```
-        
-
-
-Clone the messagebroker-config repository: https://github.com/DoSomething/messagebroker-config.
-Create a symlink in the root of mbp-mailchimp-webhooks to mb-config.inc in messagebroker-config.
-Create a symlink in the root of mbp-mailchimp-webhooks to wherever the mb-secure-config.inc file is.
-Publish Messages with the Producer
-
-Install dependencies: composer install
-Send POST requests to mbp-mailchimp-webhooks.php.
-Notes
-
-To simulate unsubscribe webhook events, make sure to include a type parameter set to unsubscribe.
-As a basic layer of security against spam, a proper key needs to be included in the URL. See code to find out what it should be.
+- A symlink in the root of the application to mb-config.inc in the [messagebroker-config](https://github.com/DoSomething/messagebroker-config) repository.
+- A symlink in the root of the application to wherever the mb-secure-config.inc file is. The contents of the file contain sensative access details. Look in the DoSomething Tech wiki for details. 
+- Further configurations can be found at [Config wiki page](https://github.com/DoSomething/message-broker/wiki/Config).
