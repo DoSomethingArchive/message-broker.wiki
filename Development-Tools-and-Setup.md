@@ -2,7 +2,7 @@ All producers and consumers can be written in an language provided they can conn
 
 Tools
 ----
-- Install Composer: https://getcomposer.org/doc/00-intro.md#installation-nix which will be use to manage dependencies.
+- Composer: https://getcomposer.org/doc/00-intro.md#installation-nix which will be use to manage dependencies by downloading libraries defined in the "require": section of a `composer.json` file. Composer is used to create autoload functionality for use by the application.
 
 Setup
 ----
@@ -15,5 +15,10 @@ Setup
   ...
 ```
 - A symlink in the root of the application to mb-config.inc in the [messagebroker-config](https://github.com/DoSomething/messagebroker-config) repository.
-- A symlink in the root of the application to wherever the mb-secure-config.inc file is. The contents of the file contain sensative access details. Look in the DoSomething Tech wiki for details. 
+- A symlink in the root of the application to wherever the mb-secure-config.inc file is. The contents of the file contain sensitive access details. Look in the DoSomething Tech wiki for details. 
 - Further configurations can be found at [Config wiki page](https://github.com/DoSomething/message-broker/wiki/Config).
+
+Applications
+----
+[RabbitMQ](http://www.rabbitmq.com/download.html)
+
