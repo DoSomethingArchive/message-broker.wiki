@@ -18,7 +18,7 @@ User activity triggered messages (campaign sign up / report back, general user r
   Sends campaign settings to Campaign API (MongoDB). Used by mbc-digest-email to compose user digest messages.
   
 **In Development**
-* **Consumer - Digest** (0.5.x): mbc-digest-email
+* **Consumer - Digest** (0.5.x): [mbc-digest-email](https://github.com/DoSomething/mbc-digest-email)
   Daily batch digest email message consisting of campaign details the user (email) is currently signed up for but had not reported back.
 * **Consumer - Cache** (0.6.x): mbc-cache
   Store persistent values in caching system (MongoDB). 
