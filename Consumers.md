@@ -12,7 +12,7 @@ User activity triggered messages (campaign sign up / report back, general user r
   Updates to Mailchimp may return error messages such as invalid email or email banned. The User API is updated with the error code to prevent future mailings to the address.
 * **Consumer - Mailchimp Resubscription** (0.4.x): [mbc-mailchimp-resubscribe](https://github.com/DoSomething/mbc-mailchimp-resubscribe)
   When Mailchimp reports that an email has unsubscribed, a new campaign signup triggers a re subscription to Mailchimp.
-* **Consumer - User Events** (0.4.x): (mbc-user-events)[https://github.com/DoSomething/mbc-user-event]
+* **Consumer - User Events** (0.4.x): [mbc-user-events](https://github.com/DoSomething/mbc-user-event)
   Passive user event triggered messages - birthday, registration anniversary
 * **Consumer - Campaign API** (0.5.x): mbc-campaign-cache
   Sends campaign settings to Campaign API (MongoDB). Used by mbc-digest-email to compose user digest messages.
