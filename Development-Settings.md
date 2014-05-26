@@ -1,3 +1,5 @@
+>> [Developer Getting Started](https://github.com/DoSomething/message-broker/wiki/Development-How-To)
+
 All producers and consumers include the `mb-settings.inc` and `mc-secure-settings.inc` files. 
 ```
 require __DIR__ . '/mb-secure-config.inc';
