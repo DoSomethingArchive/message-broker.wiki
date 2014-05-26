@@ -14,7 +14,7 @@ User activity triggered messages (campaign sign up / report back, general user r
   When Mailchimp reports that an email has unsubscribed, a new campaign signup triggers a re subscription to Mailchimp.
 * **Consumer - User Events** (0.4.x): [mbc-user-events](https://github.com/DoSomething/mbc-user-event)
   Passive user event triggered messages - birthday, registration anniversary
-* **Consumer - Campaign API** (0.5.x): mbc-campaign-cache
+* **Consumer - Campaign API** (0.5.x): [mbc-campaign-cache](https://github.com/DoSomething/mbc-campaign-cache)
   Sends campaign settings to Campaign API (MongoDB). Used by mbc-digest-email to compose user digest messages.
   
 **In Development**
