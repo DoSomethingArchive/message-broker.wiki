@@ -34,7 +34,9 @@ Additional details on this process can be found in the Message Broker wiki ().
 ## Notes:
 Wait for `mbc-user-import` to run via Jenkins every 3 hours, it will detect the presence of the upload csv file... or trigger in manually via the rabbit1 Jenkins dashboard: `http://10.241.0.14:8080`.
 
-- When `mbc-user-import` is done processing there will be entries in the userImportQueue (check status in RabbitMQ Management  dashboard: http://10.241.0.14:15672/#/queues). There will also be an entry in the `import-summaries` collection in the `mb-logging` database on the  apps` server that logs the import file name and the number of user entries. This is the result of an entry in the `userImportExistingLoggingQueue` which is consumed by `mbc-import-logging` app resulting in a cURL call to `mb-logging-api` that makes an entry in the `mb-logging` database.
+- When `mbc-user-import` is done processing there will be entries in the userImportQueue (check status in RabbitMQ Management  dashboard: http://10.241.0.14:15672/#/queues). 
+
+There will also be an entry in the `import-summaries` collection in the `mb-logging` database on the  apps` server that logs the import file name and the number of user entries. This is the result of an entry in the `userImportExistingLoggingQueue` which is consumed by `mbc-import-logging` app resulting in a cURL call to `mb-logging-api` that makes an entry in the `mb-logging` database.
 ```
 dosomething@QAapps:~$ mongo
 MongoDB shell version: 2.4.9
