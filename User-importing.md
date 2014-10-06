@@ -26,7 +26,7 @@ $ ssh dosomething@admin.dosomething.org -p 38383
 $ scp 20xx-xx-xx.csv dosomething@10.241.0.14:/opt/rabbit/mbp-user-import/data/20xx-xx-xx.csv
 $ rm 20xx-xx-xx.csv
 ```
-*Step 5*: Upload CSV file to box.com account `https://dosomething.app.box.com/files`:
+**Step 5**: Upload CSV file to box.com account `https://dosomething.app.box.com/files`:
 -> User Imports -> niche.com
 
 Additional details on this process can be found in the Message Broker wiki ().
