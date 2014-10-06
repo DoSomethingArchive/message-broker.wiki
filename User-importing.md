@@ -106,4 +106,4 @@ userimport-niches
   - The `transactionalQueue` will become backed up in the Acked state and if overloaded the Ready state. This is fine, it will processed until the queue is empty. The calls to Mandrill are slower than `mbc-transactional-email` processes the queue entries.
   - The `userRegistrationQueue` will become backed up as the Mailchimp call is processed in batches of 200 every 10 minutes. This queue will slowly return to zero.
     
-- When `mbp-logging-reports` is done processing you can search for sent messages in Mandrill to any of the report emails once the `transactionalQueue` has returned to zero. The message will have a subject of "User Import Report - <report date>".
+- When `mbp-logging-reports` is done processing you can search for sent messages in Mandrill to any of the report emails once the `transactionalQueue` has returned to zero. The message will have a subject of "User Import Report - \<report date\>".
