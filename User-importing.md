@@ -7,13 +7,13 @@ This producer triggers a series of consumers and producers detailed below. The
 
 #Importing users from niche.com
 
-\1. Download CSV file from gmail (machines@dosomething.org) to local download direcory.
+Step 1: Download CSV file from gmail (machines@dosomething.org) to local download direcory.
   - see Gleb for "K" password, download to local "downloads" directory. Example:
 ```
 $ pwd
 /Users/darrenlee/Downloads
 ```
-\2. Upload CSV file to admin server voa scp
+Step 2: Upload CSV file to admin server voa scp
 ```
 $ scp -P 38383 2014-10-04.csv dosomething@10.241.0.21:/home/dosomething/2014-10-04.csv
 ```
