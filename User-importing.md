@@ -99,7 +99,7 @@ userimport-niches
   - jbladt@dosomething.org
 ```
 
-## Things to note:
+## Other items of interest:
 
 - When `mbc-user-import` is running you should see:
   - All of the queue entries in `userImportQueue` moved to "Unacked" up to 5000 messages
