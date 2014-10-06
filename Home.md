@@ -15,6 +15,7 @@
     - [mbc-heartbeat](https://github.com/DoSomething/mbc-heartbeat)
 - [Troubleshooting](https://github.com/DoSomething/message-broker/wiki/Troubleshooting)
 - [Developer Getting Started](https://github.com/DoSomething/message-broker/wiki/Development-How-To)
+- [User Imports from CSV](https://github.com/DoSomething/message-broker/wiki/User-importing)
 
 Message Broker
 ==============
