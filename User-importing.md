@@ -7,26 +7,26 @@ This producer triggers a series of consumers and producers detailed below. The
 
 #Importing users from niche.com
 
-Step 1: Download CSV file from gmail (machines@dosomething.org) to local download direcory.
+*Step 1*: Download CSV file from gmail (machines@dosomething.org) to local download direcory.
   - see Gleb for "K" password, download to local "downloads" directory. Example:
 ```
 $ pwd
 /Users/darrenlee/Downloads
 ```
-Step 2: Upload CSV file to admin server voa scp
+*Step 2*: Upload CSV file to admin server voa scp
 ```
 $ scp -P 38383 2014-10-04.csv dosomething@10.241.0.21:/home/dosomething/2014-10-04.csv
 ```
-3. ssh to admin server
+*Step 3*: ssh to admin server
 ```
 $ ssh dosomething@admin.dosomething.org -p 38383
 ```
-4. Transfer CSV file from admin to rabbit1 server via scp: `rabbit1 -> /opt/rabbit/mbp-user-import`
+*Step 4*: Transfer CSV file from admin to rabbit1 server via scp: `rabbit1 -> /opt/rabbit/mbp-user-import`
 ```
 $ scp 20xx-xx-xx.csv dosomething@10.241.0.14:/opt/rabbit/mbp-user-import/data/20xx-xx-xx.csv
 $ rm 20xx-xx-xx.csv
 ```
-5. Upload CSV file to box.com account `https://dosomething.app.box.com/files`:
+*Step 5*: Upload CSV file to box.com account `https://dosomething.app.box.com/files`:
 -> User Imports -> niche.com
 
 Additional details on this process can be found in the Message Broker wiki ().
