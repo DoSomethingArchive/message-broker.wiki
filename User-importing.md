@@ -28,10 +28,11 @@ $ ssh dosomething@admin.dosomething.org -p 38383
 ```
 **Step 4**: Transfer CSV file from admin to rabbit1 server via scp: `rabbit1 -> /opt/rabbit/mbp-user-import`
 ```
+$ chmod 644 20xx-xx-xx.csv
 $ scp 20xx-xx-xx.csv dosomething@10.241.0.14:/opt/rabbit/mbp-user-import/data/20xx-xx-xx.csv
 $ rm 20xx-xx-xx.csv
 ```
-**Step 5**: Upload CSV file to box.com account `https://dosomething.app.box.com/files`:
+**Step 6**: Upload CSV file to box.com account `https://dosomething.app.box.com/files`:
 -> User Imports -> niche.com
 
 Additional details on this process can be found in the Message Broker wiki ().
@@ -39,7 +40,7 @@ Additional details on this process can be found in the Message Broker wiki ().
 ## Notes:
 - Wait for `mbp-user-import` to run via Jenkins every 3 hours, it will detect the presence of the upload csv file... or trigger in manually via the rabbit1 Jenkins dashboard: `http://10.241.0.14:8080`.
 
-- `mbp-user-import` will only detect the presence of files from the same day that follow the format `Y-m-d.csv`. When the `mbp-user-import` Jenkins job completes, it will automatically start the `mbc-user-import` job.
+- `mbp-user-import` will only detect the presence of files from the same day that follow the format `Y-m-d.csv`.
 
 - When `mbc-user-import` is done processing there will be entries in the userImportQueue (check status in RabbitMQ Management  dashboard: http://10.241.0.14:15672/#/queues). 
 
