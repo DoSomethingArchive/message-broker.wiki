@@ -11,7 +11,7 @@ This producer triggers a series of consumers and producers detailed below. The
   - see Gleb for "K" password, download to local "downloads" directory. Example:
 ```
 $ pwd
-/Users/darrenlee/Downloads
+ex: /Users/darrenlee/Downloads
 ```
 **Step 2**: Upload CSV file to admin server voa scp
 ```
