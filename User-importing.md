@@ -15,12 +15,12 @@ ex: /Users/darrenlee/Downloads
 ```
 **Step 2**: Upload CSV file to admin server voa scp
 ```
-$ scp -P 38383 2014-10-04.csv dosomething@10.241.0.21:/home/dosomething/2014-10-04.csv
+$ scp -P 38383 20yy-mm-dd.csv dosomething@10.241.0.21:/home/dosomething/20yy-mm-dd.csv
 ```
 
 Alternatively, in case the above doesn't work:
 ```
-$ scp -P 38383 2014-10-04.csv dosomething@admin.dosomething.org:/home/dosomething/2014-10-04.csv
+$ scp -P 38383 20yy-mm-dd.csv dosomething@admin.dosomething.org:/home/dosomething/20yy-mm-dd.csv
 ```
 **Step 3**: ssh to admin server
 ```
@@ -28,9 +28,9 @@ $ ssh dosomething@admin.dosomething.org -p 38383
 ```
 **Step 4**: Transfer CSV file from admin to rabbit1 server via scp: `rabbit1 -> /opt/rabbit/mbp-user-import`
 ```
-$ chmod 644 20xx-xx-xx.csv
-$ scp 20xx-xx-xx.csv dosomething@10.241.0.14:/opt/rabbit/mbp-user-import/data/20xx-xx-xx.csv
-$ rm 20xx-xx-xx.csv
+$ chmod 644 20yy-mm-dd.csv
+$ scp 20yy-mm-dd.csv dosomething@10.241.0.14:/opt/rabbit/mbp-user-import/data/20yy-mm-dd.csv
+$ rm 20yy-mm-dd.csv
 ```
 **Step 6**: Upload CSV file to box.com account `https://dosomething.app.box.com/files`:
 -> User Imports -> niche.com
