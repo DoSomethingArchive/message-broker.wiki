@@ -1,6 +1,6 @@
 >> [Developer Getting Started](https://github.com/DoSomething/message-broker/wiki/Development-How-To)
 
-All producers and consumers can be written in an language provided they can connect to RabbitMQ. In the case of DoSomething, PHP is used.
+All producers and consumers can be written in an language provided they can connect to RabbitMQ. Often PHP is used in conjunction with the messagebroker-phplib library but node.js and Python are also used. As long as there's a AMPQ library it should be possible - "pick your poison!".
 
 Tools
 ----
