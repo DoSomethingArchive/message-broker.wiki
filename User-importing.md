@@ -28,7 +28,7 @@ $ ssh dosomething@admin.dosomething.org -p 38383
 ```
 **Step 4**: Transfer CSV file from admin to rabbit1 server via scp: `rabbit1 -> /opt/rabbit/mbp-user-import`
 ```
-$ chmod 764 20yy-mm-dd.csv
+$ chmod 664 20yy-mm-dd.csv
 -rwxrw-r--   1 dosomething dosomething     393253 Oct 19 09:11 20yy-mm-dd.csv
 $ scp 20yy-mm-dd.csv dosomething@10.241.0.14:/opt/rabbit/mbp-user-import/data/20yy-mm-dd.csv
 $ rm 20yy-mm-dd.csv
