@@ -32,7 +32,8 @@ and consumers that issue email requests to vendors. Currently supporting:
 
 [RabbitMQ](http://www.rabbitmq.com)is used to manage the communication between the producer and
 consumers. RabbitMQ acts as a communication bus that uses the [AMQP](http://amqp.org)
-protocall. AMQP is an open, general-purpose protocol for messaging.
+protocall. AMQP is an open, general-purpose protocol for messaging. 
+- [AMQP 0-9-1 Model Explained](https://www.rabbitmq.com/tutorials/amqp-concepts.html)
 
 - [Development Road Map](https://github.com/DoSomething/message-broker/wiki/Development-Roadmap)
 https://raw.githubusercontent.com/DoSomething/message-broker/master/resources/0.5.0-Newman-140526.jpg (click for larger image)
