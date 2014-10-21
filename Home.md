@@ -18,7 +18,7 @@
 - [Developer Getting Started](https://github.com/DoSomething/message-broker/wiki/Development-How-To)
 - [User Imports from CSV](https://github.com/DoSomething/message-broker/wiki/User-importing)
 
-##Bla
+##Message Broker
 A system to manage communication / messages sent to DoSomething.org members.
 The system is loosely coupled between producers:
 
