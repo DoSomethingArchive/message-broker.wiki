@@ -1,5 +1,5 @@
 ### Index
-- [Introduction](##Bla)
+- [Introduction](https://github.com/DoSomething/message-broker/wiki#message-broker)
 - [Config](https://github.com/DoSomething/message-broker/wiki/Config)
 - [SysOps](https://github.com/DoSomething/message-broker/wiki/SysOps)
 - [Development-Roadmap](https://github.com/DoSomething/message-broker/wiki/Development-Roadmap)
