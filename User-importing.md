@@ -30,7 +30,7 @@ $ ssh dosomething@admin.dosomething.org -p 38383
 ```
 $ chmod 664 20yy-mm-dd.csv
 -rwxrw-r--   1 dosomething dosomething     393253 Oct 19 09:11 20yy-mm-dd.csv
-$ scp 20yy-mm-dd.csv dosomething@10.241.0.14:/opt/rabbit/mbp-user-import/data/20yy-mm-dd.csv
+$ scp 20yy-mm-dd.csv machines@10.241.0.14:/opt/rabbit/mbp-user-import/data/20yy-mm-dd.csv
 $ rm 20yy-mm-dd.csv
 ```
 **Step 6**: Upload CSV file to box.com account `https://dosomething.app.box.com/files`:
