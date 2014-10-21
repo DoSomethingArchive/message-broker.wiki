@@ -1,5 +1,5 @@
 ### Index
-- [Introduction](##Message Broker)
+- [Introduction](##Bla)
 - [Config](https://github.com/DoSomething/message-broker/wiki/Config)
 - [SysOps](https://github.com/DoSomething/message-broker/wiki/SysOps)
 - [Development-Roadmap](https://github.com/DoSomething/message-broker/wiki/Development-Roadmap)
@@ -18,8 +18,7 @@
 - [Developer Getting Started](https://github.com/DoSomething/message-broker/wiki/Development-How-To)
 - [User Imports from CSV](https://github.com/DoSomething/message-broker/wiki/User-importing)
 
-##Message Broker
-==============
+##Bla
 A system to manage communication / messages sent to DoSomething.org members.
 The system is loosely coupled between producers:
 
