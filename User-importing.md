@@ -31,6 +31,7 @@ $ ssh dosomething@admin.dosomething.org -p 38383
 $ rsync --chmod=u+rw,g+rw,o+r 20xx-xx-xx.csv machines@10.241.0.14:/opt/rabbit/mbp-user-import/data/20xx-xx-xx.csv
 ```
 Note: `rsync` is used rather than `scp` to set the file permissions of the remote file.
+
 **Step 6**: Upload CSV file to box.com account `https://dosomething.app.box.com/files`:
 -> User Imports -> niche.com
 
