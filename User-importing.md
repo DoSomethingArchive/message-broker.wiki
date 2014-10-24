@@ -28,11 +28,9 @@ $ ssh dosomething@admin.dosomething.org -p 38383
 ```
 **Step 4**: Transfer CSV file from admin to rabbit1 server via scp: `rabbit1 -> /opt/rabbit/mbp-user-import`
 ```
-$ chmod 664 20yy-mm-dd.csv
--rwxrw-r--   1 dosomething dosomething     393253 Oct 19 09:11 20yy-mm-dd.csv
-$ scp 20yy-mm-dd.csv machines@10.241.0.14:/opt/rabbit/mbp-user-import/data/20yy-mm-dd.csv
-$ rm 20yy-mm-dd.csv
+$ rsync --chmod=u+rw,g+rw,o+r 20xx-xx-xx.csv machines@10.241.0.14:/opt/rabbit/mbp-user-import/data/20xx-xx-xx.csv
 ```
+Note: `rsync` is used rather than `scp` to set the file permissions of the remote file.
 **Step 6**: Upload CSV file to box.com account `https://dosomething.app.box.com/files`:
 -> User Imports -> niche.com
 
