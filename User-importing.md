@@ -25,10 +25,19 @@ $ ssh dosomething@admin.dosomething.org -p 38383
 ```
 $ rsync --chmod=u+rw,g+rw,o+r 20xx-xx-xx.csv machines@10.241.0.14:/opt/rabbit/mbp-user-import/data/20xx-xx-xx.csv
 ```
-Note: `rsync` is used rather than `scp` a `rsync` supports setting the file permissions of the remote file.
+**Note**: `rsync` is used rather than `scp` a `rsync` supports setting the file permissions of the remote file.
+**Note**: The Jenkins cron job is looking for a csv with today's date. In the case where a csv file from a previous date needs to be processed:
 
-**Step 6**: Upload CSV file to box.com account `https://dosomething.app.box.com/files`:
+**Alternative Step 4.1**: After uploading the csv file to `/opt/rabbit/mbp-user-import/data/20xx-xx-xx.csv`, from the command line:
+```
+$ php mbp-user-import.php 20xx-xx-xx.csv
+```
+This will import the csv file which can be confirmed by the presence of entries in the `userImportQueue` in the RabbitMQ Managment dashboard (http://10.241.0.14:15672/#/queues). The queue will need to be processed by trigging the `mbc-user-import` Jenkins job: http://10.241.0.14:8080.
+
+**Step 5**: Upload CSV file to box.com account `https://dosomething.app.box.com/files`:
 -> User Imports -> niche.com
+
+
 
 ## Notes:
 - Wait for `mbp-user-import` to run via Jenkins every 3 hours, it will detect the presence of the upload csv file... or trigger in manually via the rabbit1 Jenkins dashboard: `http://10.241.0.14:8080`.
