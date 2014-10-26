@@ -17,16 +17,11 @@ ex: /Users/darrenlee/Downloads
 ```
 $ scp -P 38383 20yy-mm-dd.csv dosomething@10.241.0.21:/home/dosomething/20yy-mm-dd.csv
 ```
-
-Alternatively, in case the above doesn't work:
-```
-$ scp -P 38383 20yy-mm-dd.csv dosomething@admin.dosomething.org:/home/dosomething/20yy-mm-dd.csv
-```
 **Step 3**: ssh to admin server
 ```
 $ ssh dosomething@admin.dosomething.org -p 38383
 ```
-**Step 4**: Transfer CSV file from admin to rabbit1 server via scp: `rabbit1 -> /opt/rabbit/mbp-user-import`
+**Step 4**: Transfer CSV file from admin to rabbit1 server via `rsync`: `rabbit1 -> /opt/rabbit/mbp-user-import` using the `machines` user.
 ```
 $ rsync --chmod=u+rw,g+rw,o+r 20xx-xx-xx.csv machines@10.241.0.14:/opt/rabbit/mbp-user-import/data/20xx-xx-xx.csv
 ```
