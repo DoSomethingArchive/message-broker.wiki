@@ -32,7 +32,10 @@ $ rsync --chmod=u+rw,g+rw,o+r 20xx-xx-xx.csv machines@10.241.0.14:/opt/rabbit/mb
 ```
 $ php mbp-user-import.php 20xx-xx-xx.csv
 ```
-This will import the csv file which can be confirmed by the presence of entries in the `userImportQueue` in the RabbitMQ Managment dashboard (http://10.241.0.14:15672/#/queues). The queue will need to be processed by trigging the `mbc-user-import` Jenkins job: http://10.241.0.14:8080.
+This will import the csv file which can be confirmed by the presence of entries in the `userImportQueue` in the RabbitMQ Managment dashboard (http://10.241.0.14:15672/#/queues). 
+
+**Alternative Step 4.2**:
+The queue will need to be processed by trigging the `mbc-user-import` Jenkins job: http://10.241.0.14:8080.
 
 **Step 5**: Upload CSV file to box.com account `https://dosomething.app.box.com/files`:
 -> User Imports -> niche.com
