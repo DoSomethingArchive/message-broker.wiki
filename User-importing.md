@@ -30,8 +30,6 @@ Note: `rsync` is used rather than `scp` a `rsync` supports setting the file perm
 **Step 6**: Upload CSV file to box.com account `https://dosomething.app.box.com/files`:
 -> User Imports -> niche.com
 
-Additional details on this process can be found in the Message Broker wiki ().
-
 ## Notes:
 - Wait for `mbp-user-import` to run via Jenkins every 3 hours, it will detect the presence of the upload csv file... or trigger in manually via the rabbit1 Jenkins dashboard: `http://10.241.0.14:8080`.
 
