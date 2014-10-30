@@ -1,6 +1,6 @@
 #mbp-user-import
 
-[Message Broker](https://github.com/DoSomething/message-broker/wiki) - [Producer](https://github.com/DoSomething/message-broker/wiki/Producers) - User import from CVS sources.
+[Message Broker](https://github.com/DoSomething/message-broker/wiki) - [Producers](https://github.com/DoSomething/message-broker/wiki/Producers) - User import from CVS sources.
 
 This producer triggers a series of consumers and producers detailed below. The
 "triggering" is managed by Jenkins (http://10.241.0.14:8080) on the `rabbit1` server.
