@@ -26,6 +26,7 @@ $ ssh dosomething@admin.dosomething.org -p 38383
 $ rsync --chmod=u+rw,g+rw,o+r 20xx-xx-xx.csv machines@10.241.0.14:/opt/rabbit/mbp-user-import/data/20xx-xx-xx.csv
 ```
 **Note**: `rsync` is used rather than `scp` as `rsync` supports setting the file permissions of the remote file.
+
 **Note**: The Jenkins cron job looks for a csv file with today's date every 4 hours. When the file is process the file name is changed by appending the timestamp of the process time. 
 
 ** In the case where a csv file from a previous date needs to be processed**:
