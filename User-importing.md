@@ -29,7 +29,7 @@ $ rsync --chmod=u+rw,g+rw,o+r 20xx-xx-xx.csv machines@10.241.0.14:/opt/rabbit/mb
 
 **Note**: The Jenkins cron job looks for a csv file with today's date every 4 hours. When the file is process the file name is changed by appending the timestamp of the process time. This prevents the file from being processed again on the next Jenkins scheduled run of the script.
 
-** In the case where a csv file from a previous date needs to be processed**:
+**In the case where a csv file from a previous date needs to be processed**:
 
 **Alternative Step 4.1**: After uploading the csv file to `/opt/rabbit/mbp-user-import/data/20xx-xx-xx.csv`, from the command line:
 ```
