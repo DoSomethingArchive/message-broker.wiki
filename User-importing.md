@@ -3,7 +3,7 @@
 [Message Broker](https://github.com/DoSomething/message-broker/wiki) - [Producers](https://github.com/DoSomething/message-broker/wiki/Producers) - User import from CVS sources.
 
 This producer triggers a series of consumers and producers detailed below. The
-"triggering" is managed by Jenkins (http://10.241.0.14:8080) on the `rabbit1` server which typically runs every 4 hours in search of a csv file with the current date (xxxx-xx-xx.csv) in `mbp-user-import/data`.
+"triggering" is managed by Jenkins (http://10.241.0.14:8080) on the `rabbit1` server which typically runs every 3 hours in search of a csv file with the current date (xxxx-xx-xx.csv) in `mbp-user-import/data`.
 
 #Importing users from niche.com
 
