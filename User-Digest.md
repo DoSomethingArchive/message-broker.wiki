@@ -1,11 +1,11 @@
 The "**User Digest**" system within the Message Broker system provides a "digest" / summary listing of all of the active campaigns a user signed up for and has not yet reported back to.
 
-**Producers**
+### Producers
 - [mbp-user-digest](https://github.com/DoSomething/mbp-user-digest)
   - Queries the `mb-user` database to collect users who have active campaign signups.
   - Generates entries in the `userDigestQueue` with a payload the details a users campaign activity.
 
-**Consumers**
+### Consumers
 - [mbc-digest-email](https://github.com/DoSomething/mbc-digest-email)
   - Consumes the `userDigestQueue`.
   - Filter by:
