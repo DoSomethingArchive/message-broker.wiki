@@ -5,7 +5,7 @@ Within the Message Broker system there resides functionality that can be grouped
 
 - [User Import](https://github.com/DoSomething/message-broker/wiki/User-Import) (daily)
 - [User Digest](https://github.com/DoSomething/message-broker/wiki/User-Digest) (weekly)
-- [User Events](https://github.com/DoSomething/message-broker/wiki/User-Events)(daily)
+- [User Events](https://github.com/DoSomething/message-broker/wiki/User-Events) (daily)
 
 > [Wiki](https://github.com/DoSomething/message-broker/wiki) : [Systems](https://github.com/DoSomething/message-broker/wiki/Systems) : **User Import**
 
