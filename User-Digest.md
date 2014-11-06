@@ -1,0 +1,1 @@
+Some descriptive text about the User Digest functionality.
