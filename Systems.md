@@ -7,7 +7,5 @@ Within the Message Broker system there resides functionality that can be grouped
 - [User Digest](https://github.com/DoSomething/message-broker/wiki/User-Digest) (weekly)
 - [User Events](https://github.com/DoSomething/message-broker/wiki/User-Events) (daily)
 
-> [Wiki](https://github.com/DoSomething/message-broker/wiki) : [Systems](https://github.com/DoSomething/message-broker/wiki/Systems) : **User Import**
-
 ### Support Systems
 - [User Unsubscribe](https://github.com/DoSomething/mbp-mailchimp-webhooks) (webhook)
