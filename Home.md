@@ -1,5 +1,6 @@
 ### Index
 - [Introduction](https://github.com/DoSomething/message-broker/wiki#message-broker)
+- [Developer Getting Started](https://github.com/DoSomething/message-broker/wiki/Development-How-To)
   - [Systems of functionality](https://github.com/DoSomething/message-broker/wiki/Systems)
     - User Events
     - User Digest
@@ -19,8 +20,6 @@
     - [mbp-heartbeat](https://github.com/DoSomething/mbp-heartbeat)
     - [mbc-heartbeat](https://github.com/DoSomething/mbc-heartbeat)
 - [Troubleshooting](https://github.com/DoSomething/message-broker/wiki/Troubleshooting)
-- [Developer Getting Started](https://github.com/DoSomething/message-broker/wiki/Development-How-To)
-- [User Imports from CSV](https://github.com/DoSomething/message-broker/wiki/User-importing)
 
 ##Message Broker
 A system to manage communication / messages sent to DoSomething.org members.
