@@ -16,3 +16,6 @@ The "**User Digest**" system within the Message Broker system provides a "digest
     - Discard closed campaign entries
     - Staff Pick at top of listing
     - Limit the number of campaigns in list
+
+### RabbitMQ System Diagram
+- coming soon
