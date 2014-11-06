@@ -12,4 +12,4 @@ Users from various sources are imported into the Message Broker system via data 
 
 ### Guides
 
-- [How to manually setup import of files](https://github.com/DoSomething/message-broker/wiki/User-importing)
+- [How to manually setup import files](https://github.com/DoSomething/message-broker/wiki/User-importing)
