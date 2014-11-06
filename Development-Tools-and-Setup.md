@@ -20,6 +20,10 @@ Setup
 - A symlink in the root of the application to wherever the mb-secure-config.inc file is. The contents of the file contain sensitive access details. Look in the DoSomething Tech wiki for details. 
 - Further configurations can be found at the [Config wiki page](https://github.com/DoSomething/message-broker/wiki/Config).
 
+NodeJS Tools
+----
+- coming soon
+
 Applications
 ----
 [RabbitMQ](http://www.rabbitmq.com/download.html) - A local copy of RabbitMQ can be used to be able to have full access to certain exchange/queues. There's also a development vhost "sandbox" that can be used for development that requires connecting to the remote server.
