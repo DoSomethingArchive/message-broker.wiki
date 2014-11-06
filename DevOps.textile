@@ -3,7 +3,7 @@
    - producer / consumer apps: /opt/rabbit
 
 **Daemonizing: Ubuntu**
-A simple [Upstart-style script](https://gist.github.com/mshmsh5000/aaabf09c6304bf642b8f) should be sufficient on modern Ubuntu distros. The files lives on `rabbit1` at: `/etc/init/\<mbp/mbc ??.conf\>`
+A simple [Upstart-style script](https://gist.github.com/mshmsh5000/aaabf09c6304bf642b8f) should be sufficient on modern Ubuntu distros. The files lives on `rabbit1` at: `/etc/init/<mbp/mbc ??.conf>`
 
 * @todo:
   - How to setup PHP deamons, auto start on system restart
