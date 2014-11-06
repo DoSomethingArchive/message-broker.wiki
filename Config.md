@@ -1,10 +1,10 @@
 > [Wiki](https://github.com/DoSomething/message-broker/wiki) : **Config**
 ***
 
-### mb-config.inc
-A single config file (mb-config.inc) is maintained in its own private repo (https://github.com/DoSomething/messagebroker-config). 
+### mb-config.inc/json
+A single config file (mb-config.inc - PHP / mb-config.json - JS) is maintained in its own [private repo](https://github.com/DoSomething/messagebroker-config). 
 
-- The file will be deployed to /opt/rabbit/messagebroker-config/mb-config.inc. 
+- The file is deployed to /opt/rabbit/messagebroker-config/mb-config.inc on `rabbit1` and `rabbit2`. 
 - The mb-secure-config.inc file should also be in this location but **not* in the repo. The .gitignore file will keep this file out of the repo.
 - All producers and consumer apps will have a symlink to this file in their root directories. Example symlink setup from the command line:
 ```
