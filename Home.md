@@ -1,5 +1,6 @@
 ### Index
 - [Introduction](https://github.com/DoSomething/message-broker/wiki#message-broker)
+  - [Systems](https://github.com/DoSomething/message-broker/wiki/Systems)
 - [Config](https://github.com/DoSomething/message-broker/wiki/Config)
 - [SysOps](https://github.com/DoSomething/message-broker/wiki/SysOps)
 - [Development-Roadmap](https://github.com/DoSomething/message-broker/wiki/Development-Roadmap)
