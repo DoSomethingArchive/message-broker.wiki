@@ -1,3 +1,6 @@
+> [Wiki](https://github.com/DoSomething/message-broker/wiki) : **Config**
+***
+
 ### mb-config.inc
 A single config file (mb-config.inc) is maintained in its own private repo (https://github.com/DoSomething/messagebroker-config). 
 
