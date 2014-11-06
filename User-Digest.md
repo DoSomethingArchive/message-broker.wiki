@@ -1,4 +1,7 @@
-The "**User Digest**" system within the Message Broker system provides a "digest" / summary listing of all of the active campaigns a user signed up for and has not yet reported back to.
+The "**User Digest**" system within the Message Broker system provides a "digest" / summary listing of all of the active campaigns a user is signed up for and has not yet reported back to. The goal:
+- regularly inform the user of the campaigns they're involved in in a summary format
+- reduce the number of messages sent to a user
+- provide a way to "push" campaign information to the user
 
 ### Producers
 - [mbp-user-digest](https://github.com/DoSomething/mbp-user-digest)
