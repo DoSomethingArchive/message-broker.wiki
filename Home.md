@@ -6,7 +6,7 @@
     - User Digest
     - User Import
 - [Config](https://github.com/DoSomething/message-broker/wiki/Config)
-- [SysOps](https://github.com/DoSomething/message-broker/wiki/SysOps)
+- [DevOps](https://github.com/DoSomething/message-broker/wiki/DevOps)
 - [Development-Roadmap](https://github.com/DoSomething/message-broker/wiki/Development-Roadmap)
 - [Message Broker PHP Object Library](https://github.com/DoSomething/messagebroker-phplib) - shared by producers and consumers
 - [Producers](https://github.com/DoSomething/message-broker/wiki/Producers)
