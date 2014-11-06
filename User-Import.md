@@ -9,6 +9,6 @@ Users from various sources are imported into the Message Broker system via data 
 ### RabbitMQ System Diagram
 - coming soon
 
-### Manual Kick-Off Steps
+### Guides
 
 - [How to add files received by email](https://github.com/DoSomething/message-broker/wiki/User-importing)
