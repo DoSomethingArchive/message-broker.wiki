@@ -2,3 +2,5 @@
 
 * Directory locations on rabbit1:
    - producer / consumer apps: /opt/rabbit
+
+* @todo: How to start deamons, PHP and JS
