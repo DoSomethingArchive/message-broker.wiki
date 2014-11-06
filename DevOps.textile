@@ -1,5 +1,5 @@
-> [Wiki](https://github.com/DoSomething/message-broker/wiki) : **DevOps**
-***
+>[Wiki](https://github.com/DoSomething/message-broker/wiki) : **DevOps**
+
 
 - Jenkins: "http://10.241.0.14:8080":http://10.241.0.14:8080
 - Directory locations on rabbit1:
