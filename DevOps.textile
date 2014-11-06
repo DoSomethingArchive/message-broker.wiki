@@ -3,4 +3,6 @@
 * Directory locations on rabbit1:
    - producer / consumer apps: /opt/rabbit
 
-* @todo: How to start deamons, PHP and JS
+* @todo:
+  - How to setup PHP deamons, auto start are system restart
+  - How to start/stop deamons, PHP and JS
