@@ -11,7 +11,7 @@ Users from various sources are imported into the Message Broker system via data 
 - [mbp-user-import](https://github.com/DoSomething/mbp-user-import)
   - Loads data from CSV file
   - Creates entries in `userImportQueue` bases in data in CSV file
-  - Logs details about the CSV file to `[mb-logging-api](https://github.com/DoSomething/mb-logging-api)`
+  - Logs details about the CSV file to ( [mb-logging-api](https://github.com/DoSomething/mb-logging-api) )
 
 ### Consumers
 - [mbp-user-digest](https://github.com/DoSomething/mbp-user-digest)
