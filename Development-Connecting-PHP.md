@@ -3,7 +3,7 @@
 
 
 **composer.json**
-`
+```
 {
     "require": {
         "php": ">= 5.3.0",
@@ -11,5 +11,5 @@
         "DoSomething/messagebroker-phplib": "0.1.*",
     },
 }
-`
+```
 
