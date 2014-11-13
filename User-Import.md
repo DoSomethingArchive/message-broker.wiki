@@ -7,6 +7,10 @@ Users from various sources are imported into the Message Broker system via data 
 - Mailchimp (if email provided)
 - `mb-users` a datastore of user information indexed by email 
 
+### Producers
+
+### Consumers
+
 ### RabbitMQ System Diagram
 - coming soon
 
