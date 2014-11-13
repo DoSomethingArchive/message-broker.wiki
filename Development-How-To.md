@@ -5,6 +5,7 @@ Developer Getting Started
 - [DoSomething RabbitMQ Management Interface](http://10.241.0.14:15672)
 - [RabbitMQ Tutorials](http://www.rabbitmq.com/getstarted.html) :+1: (if you read anything, read these)
 - [RabbitMQ loves settings](https://github.com/DoSomething/message-broker/wiki/Development-Settings)
+- [Connecting from PHP](https://github.com/DoSomething/message-broker/wiki/Development-Connecting-PHP)
 
 Concepts
 ====
