@@ -1,4 +1,4 @@
-> [Wiki](https://github.com/DoSomething/message-broker/wiki) : **Developer Getting Started**
+> [Wiki](https://github.com/DoSomething/message-broker/wiki) : **Development How To**
 ***
 - [Concepts](https://github.com/DoSomething/message-broker/wiki/Development-How-To)
 - [Development Tools](https://github.com/DoSomething/message-broker/wiki/Development-Tools-and-Setup)
