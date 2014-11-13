@@ -1,10 +1,10 @@
 ### Index
 - [Introduction](https://github.com/DoSomething/message-broker/wiki#message-broker)
 - [Developer Getting Started](https://github.com/DoSomething/message-broker/wiki/Development-How-To)
-  - [Systems of functionality](https://github.com/DoSomething/message-broker/wiki/Systems)
-    - User Events
-    - User Digest
-    - User Import
+- [Systems of functionality](https://github.com/DoSomething/message-broker/wiki/Systems)
+  - User Events
+  - User Digest
+  - User Import
 - [Config](https://github.com/DoSomething/message-broker/wiki/Config)
 - [DevOps](https://github.com/DoSomething/message-broker/wiki/DevOps)
 - [Development-Roadmap](https://github.com/DoSomething/message-broker/wiki/Development-Roadmap)
