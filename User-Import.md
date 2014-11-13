@@ -22,6 +22,11 @@ Users from various sources are imported into the Message Broker system via data 
   - Signup to Mobile Commons (mobile), check to see if the number already exists. Add number or log existing.
   - Add email to Mailchimp for future segmentation
 
+-[mbc-logging-reports](https://github.com/DoSomething/mbp-logging-reports)
+  - Generate reports based on logged data
+    - Number of user imported by batch
+    - Number of existing users by import batch
+
 ### RabbitMQ System Diagram
 - coming soon
 
