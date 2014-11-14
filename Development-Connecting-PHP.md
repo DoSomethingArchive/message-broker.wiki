@@ -27,8 +27,6 @@
 **$config**
 ```
   $config = array(
-    // Routing key
-    'routingKey' => getenv('MB_CGG_VOTE_ROUTING_KEY'),
 
     // Exchange options
     'exchange' => array(
@@ -50,8 +48,14 @@
         'bindingKey' => getenv('MB_EVENT_APPLICATIONS_ROUTING_KEY'),
       ),
     ),
+
+    // Routing key
+    'routingKey' => getenv('MB_CGG_VOTE_ROUTING_KEY'),
   );
 ```
+**Routing Key**: It's possible for the application to use the supplied `routingKey` value or to adjust what key is sent with a message to control what functionality is triggered within the consumers attached to the `MB_EVENT_APPLICATIONS_EXCHANGE`. Examples for the Celebrities Gone Good (CGG) application:
+- `event.cgg.registration`
+- `event.cgg.vote`
 
 **Connect**:
 ```
