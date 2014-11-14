@@ -2,7 +2,7 @@
 ***
 
 
-**composer.json**
+**1. composer.json**
 ```
 {
     "require": {
@@ -13,7 +13,7 @@
 }
 
 ```
-**$credentials**
+**2. $credentials**
 ```
   $credentials = array (
     'host' => getenv('RABBITMQ_HOST') ? getenv('RABBITMQ_HOST') : 'localhost',
@@ -24,7 +24,7 @@
   );
 ```
 
-**$config**
+**3. $config**
 ```
   $config = array(
 
@@ -57,12 +57,12 @@
 - `event.cgg.registration`
 - `event.cgg.vote`
 
-**Connect**:
+**4. Connect**:
 ```
   $mb = new MessageBroker($credentials, $config);
 ```
 
-**Construct message payload**:
+**5. Construct message payload**:
 ```
 $payload = (
   'email' => 'example@example.com',
@@ -70,7 +70,7 @@ $payload = (
 );
 ```
 
-**Send message**:
+**6. Send message**:
 ```
   $payload = serialize($payload);
   $mb->publishMessage($payload);
