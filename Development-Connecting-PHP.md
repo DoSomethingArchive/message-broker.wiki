@@ -21,6 +21,7 @@
     'vhost' => getenv('RABBITMQ_VHOST') ? getenv('RABBITMQ_VHOST') : '',
   );
 ```
+See **mb-secure-config.inc** in Tech wiki for details: https://sites.google.com/a/dosomething.org/tech/server/sensitive-config-variables/message-broker
 
 **3. $config**
 ```
