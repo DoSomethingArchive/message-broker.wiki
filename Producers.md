@@ -8,8 +8,7 @@ Message Broker PHP Library - https://github.com/DoSomething/messagebroker-phplib
 
 * **[Producer - Email Unsubscribe](https://github.com/DoSomething/mbp-mailchimp-webhooks)** (Drupal) (0.3.x)
   via MailChimp web hooks pointing at endpoint / callback
-
-**Planned**
 * **[Producer - User Event - Yearly Anniversary](https://github.com/DoSomething/mbp-user-event)** (0.4.x)
 * **[Producer - User Event - Birthday](https://github.com/DoSomething/mbp-user-event)** (0.4.x)
 * **[Producer - User Digest Email](https://github.com/DoSomething/mbp-campaign-digest)** (0.5.x): mbp-digest-email
+
