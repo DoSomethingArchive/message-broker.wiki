@@ -10,4 +10,4 @@ Fatal error: Uncaught exception 'PhpAmqpLib\Exception\AMQPRuntimeException' with
 ```
 Failed to create Message Broker library...
 ```
-Typically this means messagebroker-phplib is out of date.
+Typically this means messagebroker-phplib is out of date and needs to be rebuild via Composer.
