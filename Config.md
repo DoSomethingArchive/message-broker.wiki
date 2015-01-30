@@ -10,7 +10,7 @@ A single config file (mb-config.inc - PHP / mb-config.json - JS) is maintained i
 ```
 $ ln -s /opt/rabbit/messagebroker-config/mb-config.inc /opt/rabbit/mbc-registration-email/mb-config.inc
 ```
-- Producers and consumers will be responsible for including the file to get the necessary vars from it.
+- Producers and consumers will be responsible for including the file to get the necessary environment vars from it.
 ```
   require('mb-secure-config.inc');
   require('mb-config.inc');
