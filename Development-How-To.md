@@ -18,7 +18,7 @@ A producer application sends a message to an exchange.
 - In the case of a "topic" exchange, depending on the `routingKey` defined when the message is sent the message will get directed to certain queues based on the `bindingKey` assigned to the exchange<->queue(s).
 
 A consumer application responds to entries from a specific queue. Depending on the settings of the queue, the message can be "acked" (acknowledged) once the consumer is done processing the entry to ensure the queue entry can safely be removed from the queue and not reprocessed. There are currently two types of consumer applications in the Message Broker system:
-- [Cron (Jenkins managed)] (http://jenkins.dosomething.org) producers and consumers that create / process queue entries in batches based on the contents of a queue at the time the process is initiated. 
+- [Cron (Jenkins managed)] (https://jenkins.dosomething.org/view/Message%20Broker/) producers and consumers that create / process queue entries in batches based on the contents of a queue at the time the process is initiated. 
 - Continuous (deamon process) where the consumer sits idle as a blocked process waiting for an entry in the queue to arrive. Once the entry is done processing the application returns to a blocked state waiting for the next queue entry.
 
 Producers and consumers are in separate repositories based on their base language:
