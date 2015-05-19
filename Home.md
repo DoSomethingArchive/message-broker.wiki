@@ -1,5 +1,6 @@
 ### Index
 - [Introduction](https://github.com/DoSomething/message-broker/wiki#message-broker)
+- [Repositories](https://github.com/DoSomething/message-broker/wiki/Repositories)
 - [Developer Getting Started](https://github.com/DoSomething/message-broker/wiki/Development-How-To)
 - [Systems of Functionality](https://github.com/DoSomething/message-broker/wiki/Systems)
   - User Events
